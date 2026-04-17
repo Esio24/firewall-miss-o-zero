@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Firewall Mission Zero</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>TERMINAL DE DEFESA</h1>
+        <div id="cronometro">05:00</div>
+    </header>
+
+    <main>
+        <section id="secao-enigma1">
+            <h2>> STATUS: SISTEMA BLOQUEADO_</h2>
+            <p>Ameaça detectada. Digite a chave de acesso BETA em formato decimal.</p>
+            <p>DICA LOG: "O ano do primeiro bug documentado convertido da base da máquina: [11110011011]"</p>
+            
+            <input type="text" id="input-senha1" placeholder="Digite o código..." autocomplete="off">
+            <button id="btn-validar1">EXECUTAR</button>
+            <p id="msg-erro1" class="erro oculto">ERRO: Código Incorreto.</p>
+        </section>
+
+        <section id="secao-enigma2" class="oculto">
+            <h2>> STATUS: FIREWALL VULNERÁVEL_</h2>
+            <p>Malware se espalhando. Feche o Protocolo de Transferência de Arquivos e o Acesso Remoto Desprotegido.</p>
+            
+            <div class="grid-portas">
+                <button class="porta" data-numero="80">PORTA 80</button>
+                <button class="porta" data-numero="21">PORTA 21</button>
+                <button class="porta" data-numero="443">PORTA 443</button>
+                <button class="porta" data-numero="23">PORTA 23</button>
+            </div>
+            
+            <button id="btn-avancar2" disabled>AVANÇAR</button>
+        </section>
+
+        <section id="secao-enigma3" class="oculto">
+            <h2>> STATUS: CAMADA FINAL_</h2>
+            <p>O núcleo está protegido por criptografia clássica. Decifre a mensagem para liberar o root.</p>
+            <p>DICA LOG: "Cifra de César."</p>
+            <p>PAYLOAD INTERCEPTADO: <strong style="color: #fff; font-size: 20px;">iluhzdoo</strong></p>
+            
+            <input type="text" id="input-senha3" placeholder="Digite a palavra original..." autocomplete="off">
+            <button id="btn-validar3">DESBLOQUEAR ROOT</button>
+            <p id="msg-erro3" class="erro oculto">ERRO: Palavra Incorreta.</p>
+        </section>
+    </main>
+
+    <div id="telaVitoria" class="oculto">
+        <h2>ACESSO CONCEDIDO</h2>
+        <p>> Conexão estabelecida...</p>
+        <p>> Firewall desativado...</p>
+        <p>> Malware neutralizado...</p>
+        <p>> Sistema restaurado...</p>
+        <br>
+        <p id="tempoFinal"></p>
+        <br>
+        <button onclick="reiniciar()">REINICIAR MISSÃO</button>
+    </div>
+
+    <div id="tela-azul" class="oculto">
+        <p>Um problema foi detectado e o sistema foi desligado para evitar danos ao computador.</p>
+        <p>CRITICAL_PROCESS_DIED</p>
+        <p>Se esta é a primeira vez que você vê esta tela de erro de parada, reinicie o computador. Se a tela aparecer novamente, siga estes passos:</p>
+        <p>Certifique-se de que qualquer novo hardware ou software está instalado corretamente. Se esta for uma nova instalação, peça ao fabricante do hardware ou software as atualizações do sistema que você pode precisar.</p>
+        <p>Se os problemas continuarem, desative ou remova qualquer hardware ou software recém-instalado. Desative as opções de memória do BIOS, como cache ou sombreamento.</p>
+        <p>Informações técnicas:</p>
+        <p>*** STOP: 0x000000EF (0x00000000, 0x00000000, 0x00000000, 0x00000000)</p>
+        <br>
+        <p>Iniciando despejo de memória física...</p>
+        <p>Despejo de memória física concluído.</p>
+        <p>Entre em contato com o administrador do sistema ou grupo de suporte técnico para obter mais assistência.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
